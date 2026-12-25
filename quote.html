@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <header class="header">
+            <span class="eyebrow">Quote Generator</span>
+        </header>
+
+        <section class="quote-card" aria-label="Random quote">
+            <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+
+            <figure class="quote-content" id="quote-content" aria-live="polite">
+                <blockquote class="quote-text" id="quote-text">
+                    Loading a quote&hellip;
+                </blockquote>
+                <figcaption class="quote-author" id="quote-author"></figcaption>
+            </figure>
+
+            <div class="card-footer">
+                <div class="actions">
+                    <button type="button" class="btn btn-primary" id="new-quote-btn" disabled>
+                        New Quote
+                    </button>
+                    <button type="button" class="btn btn-secondary" id="copy-quote-btn" aria-label="Copy quote to clipboard">
+                        Copy
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p class="hint">Press <kbd>Space</kbd> for another quote</p>
+            <p class="source-status" id="source-status"></p>
+        </footer>
+    </main>
+
+    <script src="quote.js"></script>
+</body>
+</html>
